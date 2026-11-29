@@ -1,0 +1,222 @@
+
+/* 全体 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 16px;
+  background: #f5f6f8;
+  color: #333;
+  font-family: sans-serif;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* ヘッダー */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  margin-bottom: 5px;
+  font-size: 32px;
+}
+
+header p {
+  color: #777;
+}
+
+#today {
+  font-size: 14px;
+}
+
+/* 学習状況 */
+.summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.summary-card {
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.summary-card h2 {
+  font-size: 15px;
+  color: #777;
+}
+
+.summary-card p {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 0;
+}
+
+/* 各セクション */
+.form-section,
+.history-section {
+  background: white;
+  padding: 24px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+h2 {
+  font-size: 20px;
+  margin-top: 0;
+}
+
+h3 {
+  font-size: 17px;
+  margin-top: 0;
+}
+
+/* 入力フォーム */
+label {
+  display: block;
+  margin: 15px 0 6px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  background: white;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #7c9bc4;
+}
+
+/* ボタン */
+button {
+  padding: 11px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #526f96;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+#study-form > button {
+  width: 100%;
+  margin-top: 22px;
+}
+
+/* 科目管理 */
+.subject-management {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.subject-add {
+  display: flex;
+  gap: 10px;
+}
+
+.subject-add input {
+  flex: 1;
+  min-width: 0;
+}
+
+.subject-add button {
+  flex-shrink: 0;
+}
+
+.subject-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.subject-item span {
+  overflow-wrap: anywhere;
+}
+
+.delete-button {
+  background: #e6e8ec;
+  color: #555;
+}
+
+/* 学習履歴 */
+.record-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.record-info {
+  min-width: 0;
+}
+
+.record-info strong {
+  font-size: 16px;
+}
+
+.record-info p {
+  margin: 5px 0;
+  overflow-wrap: anywhere;
+}
+
+.record-meta {
+  font-size: 13px;
+  color: #888;
+}
+
+.empty-message {
+  text-align: center;
+  color: #999;
+  padding: 20px 0;
+}
+
+/* スマートフォン */
+@media (max-width: 480px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .form-section,
+  .history-section {
+    padding: 18px;
+  }
+
+  .summary-card {
+    padding: 15px 8px;
+  }
+
+  .record-item {
+    align-items: flex-start;
+  }
+}

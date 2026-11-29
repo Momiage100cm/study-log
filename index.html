@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Log</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="container">
+
+    <header>
+      <h1>Study Log</h1>
+      <p>毎日の学習を記録しよう。</p>
+      <p id="today"></p>
+    </header>
+
+    <!-- 学習状況 -->
+    <section class="summary">
+      <div class="summary-card">
+        <h2>合計学習時間</h2>
+        <p><span id="total-time">0</span> 分</p>
+      </div>
+
+      <div class="summary-card">
+        <h2>記録数</h2>
+        <p><span id="record-count">0</span> 件</p>
+      </div>
+    </section>
+
+    <!-- 学習記録フォーム -->
+    <section class="form-section">
+      <h2>学習を記録する</h2>
+
+      <form id="study-form">
+
+        <label for="subject">科目</label>
+        <select id="subject" required>
+          <option value="">科目を選択してください</option>
+        </select>
+
+        <label for="duration">学習時間（分）</label>
+        <input
+          type="number"
+          id="duration"
+          min="1"
+          max="1440"
+          placeholder="例：30"
+          required
+        >
+
+        <label for="content">学習内容</label>
+        <input
+          type="text"
+          id="content"
+          maxlength="100"
+          placeholder="例：英単語の復習"
+          required
+        >
+
+        <button type="submit">＋ 記録する</button>
+      </form>
+
+      <!-- 科目管理 -->
+      <div class="subject-management">
+        <h3>科目の管理</h3>
+
+        <label for="new-subject">新しい科目を追加</label>
+
+        <div class="subject-add">
+          <input
+            type="text"
+            id="new-subject"
+            maxlength="30"
+            placeholder="例：プログラミング"
+          >
+
+          <button type="button" id="add-subject">
+            追加
+          </button>
+        </div>
+
+        <div id="subject-list"></div>
+      </div>
+    </section>
+
+    <!-- 学習履歴 -->
+    <section class="history-section">
+      <h2>学習履歴</h2>
+
+      <div id="record-list">
+        <p class="empty-message">まだ記録がありません。</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
